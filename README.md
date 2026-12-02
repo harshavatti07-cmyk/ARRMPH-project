@@ -1,2 +1,6 @@
 # ARRMPH-project
-By using the some references
+class Main {
+  public static void main(String[] args) {
+    System.out.println("beginning project");
+  }
+}
